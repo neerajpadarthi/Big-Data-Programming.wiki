@@ -2,7 +2,9 @@
 ### ``Class ID: 22``
 ### ``ICP : 1``
 
-# Objective
+# Topic: Installing Cloudera and visualize Hadoop data with Hue
+
+# Task
 
 * Cloudera installation
 * Use the given dataset
@@ -13,6 +15,11 @@
 * View the first and last lines(approximately 5) of a merged dataset using appropriate hdfs commands 
 * Create a new text file and load it into hdfs and try to append all three datasets. 
 
+# Features 
+
+* Cloudera
+* Hadoop
+* Hue
 
 # Loading and Appending Files 
 
