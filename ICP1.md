@@ -21,7 +21,7 @@
 * Hadoop
 * Hue
 
-# Loading and Appending Files 
+# Question Loading and Appending Files 
 
 1. hadoop fs -mkdir /user/cloudera/bdp/icp1
 2. hadoop fs -ls /user/cloudera/bdp/icp1
@@ -40,14 +40,14 @@
 ![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/ICP1/Documentation/2.png)
 
 
-# Visualizing file with Hue
+# Question Visualizing file with Hue
 
 * Opening the Hue, going to the file system and its respective path.
 
 ![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/ICP1/Documentation/3.png)
 
 
-# Viewing first and last lines of the merged data set
+# Question Viewing first and last lines of the merged data set
 
 1. hadoop fs -cat /user/cloudera/bdp/icp1/word_list.txt | head -n 5
 2. hadoop fs -cat /user/cloudera/bdp/icp1/word_list.txt | head -n 5 |hadoop fs -put - /user/cloudera/bdp/icp1/head.txt
@@ -66,7 +66,7 @@
 
 ![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/ICP1/Documentation/5.png)
  
-# Creating a new file by appending all the data sets.
+# Question Creating a new file by appending all the data sets.
 
 1. hadoop fs -text /user/cloudera/bdp/icp1/*.txt | hadoop fs -put - /user/cloudera/bdp/icp1/consolidated.txt
 1. hadoop fs -ls /user/cloudera/bdp/icp1
