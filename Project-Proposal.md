@@ -2,7 +2,7 @@
 
 ## Team Members:
 * Neeraj Padarthi - 19
-* Harish Jakkala - 11
+* Hiresh Jakkala - 11
 * Hari Y - 29
 
 ## Objective
