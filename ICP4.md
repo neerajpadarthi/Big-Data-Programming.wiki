@@ -1,0 +1,33 @@
+### ``Name : Neeraj Padarthi``
+### ``Class ID: 19``
+### ``Spark ICP : 4``
+
+## Objective
+
+* To do spark streaming using Log File Generator
+* To do spark streaming for TCP Socket
+
+## Apache Spark Streaming
+
+* Spark Streaming is done using log file generator
+* Spark Streaming is done by receiving from a data server listening on a TCP socket
+* Spark Streaming is an extension of the core Spark API
+* It enables scalable, high-throughput, fault-tolerant stream processing of live data streams
+* Spark Streaming provides a high-level abstraction called discretized stream or DStream
+* It represents a continuous stream of data.
+
+
+## Log File Generator 
+
+### Input File
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/input.png)
+
+### Writing LOGs
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4%20-1.png) 
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/ICP4%20-2.png)
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/ICP4-3.png)
+
