@@ -31,3 +31,15 @@
 
 ![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/ICP4-3.png)
 
+### Reading Files - File streaming 
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4-4%20reading.png)
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4-op.png)
+
+
+## NetCat
+
+### Input Socket 
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4%203.png)
+
