@@ -38,8 +38,25 @@
 ![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4-op.png)
 
 
-## NetCat
+## NetCat/TCP
 
-### Input Socket 
+### Input Socket - NETCAT
 ![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4%203.png)
+
+### Input Socket - TCP
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/tcp1.png)
+
+### Output - NETCAT
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4%202.png)
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/icp4%204.png)
+
+### Output - TCP
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/tcp2.png)
+
+## Bonus
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming/blob/master/S%20ICP4/Documentation/bonus.png)
+
 
